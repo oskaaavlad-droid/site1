@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta
+      name="description"
+      content="Ryton Studio — web-разработка, дизайн студия и бренд-дизайн. Создаём сайты, дизайн и мерч для вас."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Ryton Studio — создаём то, что нужно вам</title>
+    <script>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <canvas id="snow-canvas" aria-hidden="true"></canvas>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <h1 class="hero__title hero-enter" id="hero-title">
+            <span class="hero__title-content">Привет, это <span class="gradient-text">Ryton Studio</span></span>
+          </h1>
+          <p class="hero__subtitle hero-enter">Мы создаём то, что нужно вам!</p>
+
+          <div class="stats hero-enter" aria-label="Ryton Studio в цифрах">
+            <article class="stat-card">
+              <strong class="stat-card__value">9</strong>
+              <p class="stat-card__label">Проектов в<br />разработке</p>
+            </article>
+            <article class="stat-card">
+              <strong class="stat-card__value">40+</strong>
+              <p class="stat-card__label">Сотрудников</p>
+            </article>
+            <article class="stat-card">
+              <strong class="stat-card__value">100%</strong>
+              <p class="stat-card__label">Довольных<br />клиентов</p>
+            </article>
+          </div>
+
+          <a
+            class="telegram-button hero-enter"
+            href="https://t.me/RytonStudio"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Написать Ryton Studio в Telegram"
+          >Telegram</a>
+
+          <a class="scroll-cue hero-enter" href="#about" aria-label="Смотрите наши работы ниже">
+            <span class="scroll-cue__text">Смотри наши работы ниже</span>
+            <svg class="scroll-cue__arrow" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M10 3v13m-5-5 5 5 5-5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <h2 class="about__title reveal" id="about-title">О нашей работе</h2>
+          <p class="about__description reveal">
+            Ruton это не просто компания, а целая экосистема специализированных подразделений
+            <img class="inline-emoji" src="/emoji/fire.svg" alt="🔥" />, каждое из которых создано для
+            решения конкретных задач на высочайшем уровне
+            <img class="inline-emoji" src="/emoji/flexed-biceps-default.svg" alt="💪" />.
+          </p>
+
+          <h3 class="specializations__title reveal">В чем мы специализируемся</h3>
+
+          <div class="specializations-grid">
+            <article class="service-card reveal">
+              <img class="service-card__icon" src="/emoji/mobile-phone.svg" alt="" aria-hidden="true" />
+              <h4>Web разработка</h4>
+              <p>Разработка сайтов и приложений</p>
+            </article>
+            <article class="service-card reveal">
+              <img class="service-card__icon" src="/emoji/paintbrush.svg" alt="" aria-hidden="true" />
+              <h4>Дизайн студия</h4>
+              <p>Обработка ваших фото, или создание под ваш запрос</p>
+            </article>
+            <article class="service-card reveal">
+              <img class="service-card__icon" src="/emoji/t-shirt.svg" alt="" aria-hidden="true" />
+              <h4>Бренд-дизайн</h4>
+              <p>Создаём мерч для вас</p>
+            </article>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <img class="feature-card__icon" src="/emoji/clapper-board.svg" alt="" aria-hidden="true" />
+              <h4>Кинематографический монтаж</h4>
+              <p>Профессиональная цветокоррекция и кинематография</p>
+            </article>
+            <article class="feature-card reveal">
+              <img class="feature-card__icon feature-card__icon--bolt" src="/emoji/high-voltage.svg" alt="" aria-hidden="true" />
+              <h4>Быстрое выполнение</h4>
+              <p>Быстрая доставка без ущерба качеству</p>
+            </article>
+            <article class="feature-card reveal">
+              <img class="feature-card__icon" src="/emoji/artist-palette.svg" alt="" aria-hidden="true" />
+              <h4>Творческий взгляд</h4>
+              <p>Воплощение твоих идей со стилем</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <section class="chat-panel" id="chat-panel" aria-labelledby="chat-title" aria-hidden="true" inert>
+      <header class="chat-panel__header">
+        <div>
+          <h2 id="chat-title">Ryton Studio</h2>
+          <p><span class="chat-status" aria-hidden="true"></span>Онлайн-чат</p>
+        </div>
+        <button class="chat-panel__close" type="button" aria-label="Закрыть чат">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="m4 4 10 10M14 4 4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+        </button>
+      </header>
+      <div class="chat-panel__messages" id="chat-messages" aria-live="polite">
+        <div class="chat-message chat-message--studio">
+          Привет! Напишите, какой проект вы хотите создать. Продолжим разговор в Telegram.
+        </div>
+      </div>
+      <form class="chat-panel__form" id="chat-form">
+        <label class="sr-only" for="chat-input">Ваше сообщение</label>
+        <textarea id="chat-input" name="message" rows="2" maxlength="800" placeholder="Ваше сообщение…" required></textarea>
+        <button type="submit">Отправить</button>
+      </form>
+    </section>
+
+    <button class="chat-fab" type="button" aria-label="Открыть чат" aria-expanded="false" aria-controls="chat-panel">
+      <span class="chat-fab__circle">
+        <svg class="chat-fab__bubble" width="28" height="23" viewBox="0 0 28 23" fill="none" aria-hidden="true">
+          <path d="M14 2C7.15 2 2 5.83 2 10.33c0 2.94 2.1 5.55 5.35 7.03L6.1 20.7l5.25-2.13c.86.14 1.75.21 2.65.21 6.85 0 12-3.83 12-8.45C26 5.83 20.85 2 14 2Z" fill="white" />
+        </svg>
+      </span>
+    </button>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
