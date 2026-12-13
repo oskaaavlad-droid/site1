@@ -7,8 +7,13 @@ export function initChat() {
   const form = document.querySelector('#chat-form');
   const input = document.querySelector('#chat-input');
   const messages = document.querySelector('#chat-messages');
+  const consent = document.querySelector('#chat-consent');
+  const consentBox = document.querySelector('#chat-consent-box');
 
-  if (!fab || !panel || !closeButton || !form || !input || !messages) return;
+  if (!fab || !panel || !closeButton || !form || !input || !messages || !consent || !consentBox) return;
+
+  consent.addEventListener('invalid', () => consentBox.classList.add('is-invalid'));
+  consent.addEventListener('change', () => consentBox.classList.remove('is-invalid'));
 
   let isOpen = false;
   let focusTimer;
@@ -55,7 +60,8 @@ export function initChat() {
   });
 
   document.addEventListener('pointerdown', (event) => {
-    if (isOpen && !panel.contains(event.target) && !fab.contains(event.target)) {
+    const legalDialogIsOpen = document.querySelector('[data-legal-dialog][open]');
+    if (isOpen && !legalDialogIsOpen && !panel.contains(event.target) && !fab.contains(event.target)) {
       closeChat(false);
     }
   });
@@ -72,6 +78,11 @@ export function initChat() {
     const text = input.value.trim();
     if (!text) {
       input.focus();
+      return;
+    }
+    if (!consent.checked) {
+      consentBox.classList.add('is-invalid');
+      consent.focus();
       return;
     }
 

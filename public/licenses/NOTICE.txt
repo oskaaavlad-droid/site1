@@ -1,0 +1,20 @@
+Ubilart Production — third-party notices
+Date: 2026-12-13
+
+1. Roboto
+Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)
+Distributed locally via @fontsource/roboto under SIL Open Font License 1.1.
+Full text: /licenses/roboto-OFL.txt
+
+2. Microsoft Fluent Emoji
+Copyright (c) Microsoft Corporation.
+3D SVG assets from microsoft/fluentui-emoji, distributed under the MIT License.
+Full text: /licenses/fluentui-emoji-Microsoft-MIT.txt
+
+3. fluentui-emoji npm package
+Copyright (c) 2022 Mohammad Abu Mattar.
+Package distributed under the MIT License.
+Full text: /emoji/LICENSE.txt
+
+These third-party components remain subject to their original licenses.
+The notices above do not transfer or limit the rights of their respective owners.
