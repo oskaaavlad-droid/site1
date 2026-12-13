@@ -1,3 +1,4 @@
+// Keep the existing contact until the new Ubilart Telegram username is provided.
 const TELEGRAM_URL = 'https://t.me/RytonStudio';
 
 export function initChat() {

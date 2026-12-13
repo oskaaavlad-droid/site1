@@ -6,10 +6,10 @@
     <meta name="theme-color" content="#000000" />
     <meta
       name="description"
-      content="Ryton Studio — web-разработка, дизайн студия и бренд-дизайн. Создаём сайты, дизайн и мерч для вас."
+      content="Ubilart Production — web-разработка, дизайн студия и бренд-дизайн. Создаём сайты, дизайн и мерч для вас."
     />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <title>Ryton Studio — создаём то, что нужно вам</title>
+    <title>Ubilart Production — создаём то, что нужно вам</title>
     <script>document.documentElement.classList.add('js');</script>
   </head>
   <body>
@@ -18,12 +18,18 @@
     <main>
       <section class="hero" aria-labelledby="hero-title">
         <div class="hero__inner">
-          <h1 class="hero__title hero-enter" id="hero-title">
-            <span class="hero__title-content">Привет, это <span class="gradient-text">Ryton Studio</span></span>
+          <h1 class="hero__title hero-enter" id="hero-title" aria-label="Привет, это Ubilart Production">
+            <span class="hero__title-content" aria-hidden="true">
+              <span>Привет, это</span>
+              <span class="hero__brand" data-brand-rotator>
+                <span class="hero__brand-sizer">Ubilart Technology</span>
+                <span class="gradient-text hero__brand-text" data-brand-text>Ubilart Production</span>
+              </span>
+            </span>
           </h1>
           <p class="hero__subtitle hero-enter">Мы создаём то, что нужно вам!</p>
 
-          <div class="stats hero-enter" aria-label="Ryton Studio в цифрах">
+          <div class="stats hero-enter" aria-label="Ubilart Production в цифрах">
             <article class="stat-card">
               <strong class="stat-card__value">9</strong>
               <p class="stat-card__label">Проектов в<br />разработке</p>
@@ -43,7 +49,7 @@
             href="https://t.me/RytonStudio"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Написать Ryton Studio в Telegram"
+            aria-label="Написать Ubilart Production в Telegram"
           >Telegram</a>
 
           <a class="scroll-cue hero-enter" href="#about" aria-label="Смотрите наши работы ниже">
@@ -59,7 +65,7 @@
         <div class="container">
           <h2 class="about__title reveal" id="about-title">О нашей работе</h2>
           <p class="about__description reveal">
-            Ruton это не просто компания, а целая экосистема специализированных подразделений
+            Ubilart Production это не просто компания, а целая экосистема специализированных подразделений
             <img class="inline-emoji" src="/emoji/fire.svg" alt="🔥" />, каждое из которых создано для
             решения конкретных задач на высочайшем уровне
             <img class="inline-emoji" src="/emoji/flexed-biceps-default.svg" alt="💪" />.
@@ -109,7 +115,7 @@
     <section class="chat-panel" id="chat-panel" aria-labelledby="chat-title" aria-hidden="true" inert>
       <header class="chat-panel__header">
         <div>
-          <h2 id="chat-title">Ryton Studio</h2>
+          <h2 id="chat-title">Ubilart Production</h2>
           <p><span class="chat-status" aria-hidden="true"></span>Онлайн-чат</p>
         </div>
         <button class="chat-panel__close" type="button" aria-label="Закрыть чат">

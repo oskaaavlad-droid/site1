@@ -5,6 +5,7 @@ import '@fontsource/roboto/700.css';
 import './styles.css';
 import { initSnow } from './snow.js';
 import { initChat } from './chat.js';
+import { initBrandRotator } from './brand-rotator.js';
 
 function initReveals() {
   const elements = document.querySelectorAll('.reveal');
@@ -33,4 +34,5 @@ function initReveals() {
 
 initSnow();
 initChat();
+initBrandRotator();
 initReveals();
